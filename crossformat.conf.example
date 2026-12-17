@@ -1,0 +1,9 @@
+# คัดลอกเป็น ~/.crossformat.conf แล้วกรอกค่าจริง (ขอค่าจริงจากทีม — ห้ามนำขึ้น GitHub)
+PROJECT="your-gcp-project"
+ZONE="asia-southeast1-a"
+BASTION="your-bastion-vm"
+SFTP_HOST="sftp.example.com"
+SFTP_PORT="22"
+SFTP_USER="your-sftp-user"
+SFTP_REMOTE_DIR="INBOUND_DIR"
+# REMOTE_TMP_DIR="my_temp"   # ไม่ต้องกรอกถ้าใช้ค่า default
